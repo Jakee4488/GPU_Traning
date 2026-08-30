@@ -1,2 +1,4 @@
 cuda_kernels/
 .ipynb_checkpoints/
+LLM_Training/checkpoints/
+__pycache__/
